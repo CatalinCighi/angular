@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^17.3.0-rc",
-    "@angular/cli": "^17.3.0-rc",
+    "@angular/cli": "^21.1.5",
     "@angular/compiler-cli": "^17.3.0-rc",
     "typescript": "~5.4.0"
   }
